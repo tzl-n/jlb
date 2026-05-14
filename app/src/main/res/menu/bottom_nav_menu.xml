@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_club"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/tab_club" />
+    <item
+        android:id="@+id/nav_play_car"
+        android:icon="@android:drawable/ic_menu_directions"
+        android:title="@string/tab_play_car" />
+    <item
+        android:id="@+id/nav_view_car"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="@string/tab_view_car" />
+    <item
+        android:id="@+id/nav_message"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="@string/tab_message" />
+    <item
+        android:id="@+id/nav_mine"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="@string/tab_mine" />
+</menu>

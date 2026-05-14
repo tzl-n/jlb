@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">jlb</string>
+    <string name="guide_image_desc">引导页背景图片</string>
+    <string name="tab_club">俱乐部</string>
+    <string name="tab_play_car">玩车</string>
+    <string name="tab_view_car">看车</string>
+    <string name="tab_message">消息</string>
+    <string name="tab_mine">我的</string>
 </resources>
