@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "jlb"
 include(":app")
+include(":core")
  
